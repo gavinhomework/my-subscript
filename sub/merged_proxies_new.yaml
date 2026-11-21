@@ -89,18 +89,6 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: France_None_hysteria_61
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
 - name: France_None_hysteria_71
   type: hysteria
   server: 62.210.70.191
@@ -205,20 +193,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: United States_None_hy_6
-  type: hysteria
-  server: 137.175.82.41
-  port: 20022
-  ports: 20022
-  auth_str: dongtaiwang.com
-  up: 1000
-  down: 1000
-  fast-open: true
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
 - name: United States_None_hy_7
   type: hysteria
   server: 137.175.82.41
@@ -241,7 +215,6 @@ proxy-groups:
   - ⚖️ 负载均衡
   - DIRECT
   - France_None_hysteria_41
-  - France_None_hysteria_61
   - France_None_hysteria_71
   - France_None_hysteria_81
   - France_None_hysteria_101
@@ -250,7 +223,6 @@ proxy-groups:
   - United States_None_hy_2
   - Germany_None_hy_3
   - United States_None_hy_4
-  - United States_None_hy_6
   - United States_None_hy_7
 - name: ⚡ 低延迟
   type: url-test
@@ -259,7 +231,6 @@ proxy-groups:
   tolerance: 50
   proxies:
   - France_None_hysteria_41
-  - France_None_hysteria_61
   - France_None_hysteria_71
   - France_None_hysteria_81
   - France_None_hysteria_101
@@ -268,7 +239,6 @@ proxy-groups:
   - United States_None_hy_2
   - Germany_None_hy_3
   - United States_None_hy_4
-  - United States_None_hy_6
   - United States_None_hy_7
 - name: ⚖️ 负载均衡
   type: load-balance
@@ -277,7 +247,6 @@ proxy-groups:
   interval: 180
   proxies:
   - France_None_hysteria_41
-  - France_None_hysteria_61
   - France_None_hysteria_71
   - France_None_hysteria_81
   - France_None_hysteria_101
@@ -286,7 +255,6 @@ proxy-groups:
   - United States_None_hy_2
   - Germany_None_hy_3
   - United States_None_hy_4
-  - United States_None_hy_6
   - United States_None_hy_7
 rules:
 - DOMAIN-KEYWORD,youtube,✈️ 出境游
