@@ -77,54 +77,76 @@ dns:
   - 2409:8000:2000:0:70::1
   - 2409:8000:2000:0:170::1
 proxies:
-- name: France_None_hysteria_41
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
+- name: Unknown_hysteria2_01
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: France_None_hysteria_61
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
+  udp: true
+- name: Unknown_hysteria2_21
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: France_None_hysteria_71
-  type: hysteria
-  server: 62.210.70.191
-  port: 23556
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
+  udp: true
+- name: Unknown_hysteria2_31
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::13
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: France_None_hysteria_81
-  type: hysteria
-  server: 62.210.124.132
-  port: 24667
-  auth-str: dongtaiwang.com
-  sni: bing.com
+  udp: true
+- name: Unknown_hysteria2_41
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
+  udp: true
+- name: Unknown_hysteria2_61
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Unknown_hysteria2_71
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::11
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Unknown_hysteria2_81
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
 - name: France_None_hysteria_101
   type: hysteria
   server: 62.210.124.132
@@ -240,10 +262,13 @@ proxy-groups:
   - ⚡ 低延迟
   - ⚖️ 负载均衡
   - DIRECT
-  - France_None_hysteria_41
-  - France_None_hysteria_61
-  - France_None_hysteria_71
-  - France_None_hysteria_81
+  - Unknown_hysteria2_01
+  - Unknown_hysteria2_21
+  - Unknown_hysteria2_31
+  - Unknown_hysteria2_41
+  - Unknown_hysteria2_61
+  - Unknown_hysteria2_71
+  - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
@@ -258,10 +283,13 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - France_None_hysteria_41
-  - France_None_hysteria_61
-  - France_None_hysteria_71
-  - France_None_hysteria_81
+  - Unknown_hysteria2_01
+  - Unknown_hysteria2_21
+  - Unknown_hysteria2_31
+  - Unknown_hysteria2_41
+  - Unknown_hysteria2_61
+  - Unknown_hysteria2_71
+  - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
@@ -276,10 +304,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 180
   proxies:
-  - France_None_hysteria_41
-  - France_None_hysteria_61
-  - France_None_hysteria_71
-  - France_None_hysteria_81
+  - Unknown_hysteria2_01
+  - Unknown_hysteria2_21
+  - Unknown_hysteria2_31
+  - Unknown_hysteria2_41
+  - Unknown_hysteria2_61
+  - Unknown_hysteria2_71
+  - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
