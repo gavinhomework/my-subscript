@@ -149,7 +149,7 @@ proxies:
   udp: true
 - name: France_None_hysteria_101
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -161,7 +161,7 @@ proxies:
   down: 55 Mbps
 - name: France_None_hysteria_111
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
