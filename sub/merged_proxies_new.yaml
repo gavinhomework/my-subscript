@@ -97,16 +97,18 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: Unknown_hysteria2_31
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::13
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+- name: France_None_hysteria_31
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
 - name: Unknown_hysteria2_41
   type: hysteria2
   server: 2001:bc8:32d7:17b::17
@@ -127,16 +129,18 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: Unknown_hysteria2_71
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::11
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+- name: France_None_hysteria_71
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
 - name: Unknown_hysteria2_81
   type: hysteria2
   server: 2001:bc8:32d7:17b::17
@@ -150,7 +154,7 @@ proxies:
 - name: France_None_hysteria_101
   type: hysteria
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -162,7 +166,7 @@ proxies:
 - name: France_None_hysteria_111
   type: hysteria
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -174,8 +178,8 @@ proxies:
 - name: United States_None_hy_0
   type: hysteria
   server: 137.175.82.41
-  port: 20022
-  ports: 20022
+  port: 25673
+  ports: 25673
   auth_str: dongtaiwang.com
   up: 1000
   down: 1000
@@ -188,8 +192,8 @@ proxies:
 - name: United States_None_hy_2
   type: hysteria
   server: 137.175.82.41
-  port: 20022
-  ports: 20022
+  port: 25672
+  ports: 25672
   auth_str: dongtaiwang.com
   up: 1000
   down: 1000
@@ -199,25 +203,25 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: Germany_None_hy_3
+- name: United States_None_hy_3
   type: hysteria
-  server: 5.83.129.90
-  port: 54177
-  ports: 54177
+  server: 137.175.82.41
+  port: 25672
+  ports: 25672
   auth_str: dongtaiwang.com
   up: 1000
   down: 1000
   fast-open: true
   protocol: udp
-  sni: apple.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
 - name: United States_None_hy_4
   type: hysteria
   server: 137.175.82.41
-  port: 20022
-  ports: 20022
+  port: 25671
+  ports: 25671
   auth_str: dongtaiwang.com
   up: 1000
   down: 1000
@@ -244,8 +248,8 @@ proxies:
 - name: United States_None_hy_7
   type: hysteria
   server: 137.175.82.41
-  port: 20022
-  ports: 20022
+  port: 45678
+  ports: 45678
   auth_str: dongtaiwang.com
   up: 1000
   down: 1000
@@ -264,16 +268,16 @@ proxy-groups:
   - DIRECT
   - Unknown_hysteria2_01
   - Unknown_hysteria2_21
-  - Unknown_hysteria2_31
+  - France_None_hysteria_31
   - Unknown_hysteria2_41
   - Unknown_hysteria2_61
-  - Unknown_hysteria2_71
+  - France_None_hysteria_71
   - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
   - United States_None_hy_2
-  - Germany_None_hy_3
+  - United States_None_hy_3
   - United States_None_hy_4
   - United States_None_hy_6
   - United States_None_hy_7
@@ -285,16 +289,16 @@ proxy-groups:
   proxies:
   - Unknown_hysteria2_01
   - Unknown_hysteria2_21
-  - Unknown_hysteria2_31
+  - France_None_hysteria_31
   - Unknown_hysteria2_41
   - Unknown_hysteria2_61
-  - Unknown_hysteria2_71
+  - France_None_hysteria_71
   - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
   - United States_None_hy_2
-  - Germany_None_hy_3
+  - United States_None_hy_3
   - United States_None_hy_4
   - United States_None_hy_6
   - United States_None_hy_7
@@ -306,16 +310,16 @@ proxy-groups:
   proxies:
   - Unknown_hysteria2_01
   - Unknown_hysteria2_21
-  - Unknown_hysteria2_31
+  - France_None_hysteria_31
   - Unknown_hysteria2_41
   - Unknown_hysteria2_61
-  - Unknown_hysteria2_71
+  - France_None_hysteria_71
   - Unknown_hysteria2_81
   - France_None_hysteria_101
   - France_None_hysteria_111
   - United States_None_hy_0
   - United States_None_hy_2
-  - Germany_None_hy_3
+  - United States_None_hy_3
   - United States_None_hy_4
   - United States_None_hy_6
   - United States_None_hy_7
